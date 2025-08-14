@@ -1,0 +1,82 @@
+// HL7 Data Type - FHIR R4_ EI[Identifier-System] - Sheet1.csv
+Instance: DatatypeEISystemToIdentifier
+InstanceOf: ConceptMap
+Title: "Datatype EI [System] to Identifier Map"
+Usage: #definition
+* title = "Datatype EI [System] to Identifier Map"
+* description = "This ConceptMap represents a mapping from the HL7 V2 Datatype EI to the FHIR Identifier Data Type."
+* id = "datatype-ei-system-to-identifier"
+* url = "http://hl7.org/fhir/uv/v2mappings/ConceptMap/datatype-ei-system-to-identifier"
+* name = "DatatypeEISystemToIdentifier"
+* insert PublicationData
+* extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/RelatedArtifact"
+* extension[0].extension[0].url = "type"
+* extension[0].extension[0].valueCode = #derived-from
+* extension[0].extension[1].url = "label"
+* extension[0].extension[1].valueString = "Datatype EI[System] to Identifier.fsh"
+* extension[0].extension[2].url = "url"
+* extension[0].extension[2].valueUri = "https://docs.google.com/spreadsheets/d/17jRe8mmxmN4n609AzQ5Q6j07KaTc0UMnVvLEfwxOHzY/edit#gid=0"
+* group[0].element[0].code = #EI.1
+* group[0].element[0].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].extension[0].extension[0].url = "type"
+* group[0].element[0].extension[0].extension[0].valueCode = #"ST"
+* group[0].element[0].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[0].extension[0].extension[1].valueInteger = 0
+* group[0].element[0].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[0].extension[0].extension[2].valueInteger = 1
+* group[0].element[0].display = "Entity Identifier"
+* group[0].element[0].target.equivalence = #equivalent
+* group[0].element[0].target.code = #$value
+* group[0].element[0].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].target.extension[0].extension[0].url = "type"
+* group[0].element[0].target.extension[0].extension[0].valueCode = #"string"
+* group[0].element[0].target.display = "$value"
+* group[0].element[1].code = #EI.2
+* group[0].element[1].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[1].extension[0].extension[0].url = "type"
+* group[0].element[1].extension[0].extension[0].valueCode = #"IS"
+* group[0].element[1].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[1].extension[0].extension[1].valueInteger = 0
+* group[0].element[1].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[1].extension[0].extension[2].valueInteger = 1
+* group[0].element[1].display = "Namespace ID"
+* group[0].element[1].target.equivalence = #equivalent
+* group[0].element[1].target.code = #system
+* group[0].element[1].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[1].target.extension[0].extension[0].url = "type"
+* group[0].element[1].target.extension[0].extension[0].valueCode = #"url"
+* group[0].element[1].target.display = "system"
+* group[0].element[1].target.dependsOn[0].property = "Narrative-Condition"
+* group[0].element[1].target.dependsOn[0].value = "Determine based on implementation context whether to map EI.2 to system or EI.3 to system"
+* group[0].element[2].code = #EI.3
+* group[0].element[2].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].extension[0].extension[0].url = "type"
+* group[0].element[2].extension[0].extension[0].valueCode = #"ST"
+* group[0].element[2].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[2].extension[0].extension[1].valueInteger = 0
+* group[0].element[2].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[2].extension[0].extension[2].valueInteger = 1
+* group[0].element[2].display = "Universal ID"
+* group[0].element[2].target.equivalence = #equivalent
+* group[0].element[2].target.code = #system
+* group[0].element[2].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].target.extension[0].extension[0].url = "type"
+* group[0].element[2].target.extension[0].extension[0].valueCode = #"url"
+* group[0].element[2].target.display = "system"
+* group[0].element[2].target.dependsOn[0].property = "Narrative-Condition"
+* group[0].element[2].target.dependsOn[0].value = "Determine based on implementation context whether to map EI.3 to system or EI.2 to system"
+* group[0].element[3].code = #EI.4
+* group[0].element[3].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].extension[0].extension[0].url = "type"
+* group[0].element[3].extension[0].extension[0].valueCode = #"ID"
+* group[0].element[3].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[3].extension[0].extension[1].valueInteger = 0
+* group[0].element[3].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[3].extension[0].extension[2].valueInteger = 1
+* group[0].element[3].display = "Universal ID Type"
+* group[0].element[3].target.equivalence = #equivalent
+* group[0].element[3].target.code = #type
+* group[0].element[3].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].target.extension[0].extension[0].url = "type"
+* group[0].element[3].target.extension[0].extension[0].valueCode = #"CodeableConcept"
+* group[0].element[3].target.display = "type"

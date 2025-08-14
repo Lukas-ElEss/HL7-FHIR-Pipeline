@@ -1,0 +1,86 @@
+// HL7 Data Type - FHIR R4_ HD[Organization] - Sheet1.csv
+Instance: DatatypeHDToOrganization
+InstanceOf: ConceptMap
+Title: "Datatype HD to Organization Map"
+Usage: #definition
+* title = "Datatype HD to Organization Map"
+* description = "This ConceptMap represents a mapping from the HL7 V2 Datatype HD to the FHIR Organization Resource."
+* id = "datatype-hd-to-organization"
+* url = "http://hl7.org/fhir/uv/v2mappings/ConceptMap/datatype-hd-to-organization"
+* name = "DatatypeHDToOrganization"
+* insert PublicationData
+* extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/RelatedArtifact"
+* extension[0].extension[0].url = "type"
+* extension[0].extension[0].valueCode = #derived-from
+* extension[0].extension[1].url = "label"
+* extension[0].extension[1].valueString = "Datatype HD to Organization.fsh"
+* extension[0].extension[2].url = "url"
+* extension[0].extension[2].valueUri = "https://docs.google.com/spreadsheets/d/1zLANrSl_qRMGtJED5BnklU9EipB4xeU4rgmtr03hbIA/edit#gid=0"
+* group[0].element[0].code = #HD.1
+* group[0].element[0].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].extension[0].extension[0].url = "type"
+* group[0].element[0].extension[0].extension[0].valueCode = #"IS"
+* group[0].element[0].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[0].extension[0].extension[1].valueInteger = 0
+* group[0].element[0].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[0].extension[0].extension[2].valueInteger = 1
+* group[0].element[0].display = "Namespace ID"
+* group[0].element[0].target.equivalence = #equivalent
+* group[0].element[0].target.code = #identifier[1].value
+* group[0].element[0].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].target.extension[0].extension[0].url = "type"
+* group[0].element[0].target.extension[0].extension[0].valueCode = #"string"
+* group[0].element[0].target.display = "identifier[1].value"
+* group[0].element[0].target.comment = "Need gForge (#20522) to change MessageHeader.destination.endpoint from 1..1 to 0..1.  Must be a reachable address."
+* group[0].element[1].code = #HD.2
+* group[0].element[1].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[1].extension[0].extension[0].url = "type"
+* group[0].element[1].extension[0].extension[0].valueCode = #"ST"
+* group[0].element[1].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[1].extension[0].extension[1].valueInteger = 0
+* group[0].element[1].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[1].extension[0].extension[2].valueInteger = 1
+* group[0].element[1].display = "Universal ID"
+* group[0].element[1].target.equivalence = #equivalent
+* group[0].element[1].target.code = #identifier[2].value
+* group[0].element[1].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[1].target.extension[0].extension[0].url = "type"
+* group[0].element[1].target.extension[0].extension[0].valueCode = #"string"
+* group[0].element[1].target.display = "identifier[2].value"
+* group[0].element[2].code = #HD.3
+* group[0].element[2].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].extension[0].extension[0].url = "type"
+* group[0].element[2].extension[0].extension[0].valueCode = #"ID"
+* group[0].element[2].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[2].extension[0].extension[1].valueInteger = 0
+* group[0].element[2].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[2].extension[0].extension[2].valueInteger = 1
+* group[0].element[2].display = "Universal ID Type"
+* group[0].element[2].target.equivalence = #equivalent
+* group[0].element[2].target.code = #identifier[2].type
+* group[0].element[2].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].target.extension[0].extension[0].url = "type"
+* group[0].element[2].target.extension[0].extension[0].valueCode = #"CodeableConcept"
+* group[0].element[2].target.extension[0].extension[1].url = "mappedVia"
+* group[0].element[2].target.extension[0].extension[1].valueUrl = "ConceptMap/table-hl70301-to-v2-0301"
+* group[0].element[2].target.display = "identifier[2].type"
+* group[0].element[2].target.comment = "Request that DNS, ISO, and UUID (and other Table 0301 values) are added to: http://hl7.org/fhir/valueset-identifier-type.html"
+* group[0].element[3].code = #HD.3
+* group[0].element[3].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].extension[0].extension[0].url = "type"
+* group[0].element[3].extension[0].extension[0].valueCode = #"ID"
+* group[0].element[3].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[3].extension[0].extension[1].valueInteger = 0
+* group[0].element[3].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[3].extension[0].extension[2].valueInteger = 1
+* group[0].element[3].display = "Universal ID Type"
+* group[0].element[3].target.equivalence = #equivalent
+* group[0].element[3].target.code = #identifier[2].system
+* group[0].element[3].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].target.extension[0].extension[0].url = "type"
+* group[0].element[3].target.extension[0].extension[0].valueCode = #"uri"
+* group[0].element[3].target.extension[0].extension[1].url = "assignment"
+* group[0].element[3].target.extension[0].extension[1].valueString = "\"urn:ietf:rfc:3986\""
+* group[0].element[3].target.display = "identifier[2].system"
+* group[0].element[3].target.dependsOn[0].property = "Computable-ANTLR"
+* group[0].element[3].target.dependsOn[0].value = "IF HD.3 IN (\"ISO\", \"UUID\")"

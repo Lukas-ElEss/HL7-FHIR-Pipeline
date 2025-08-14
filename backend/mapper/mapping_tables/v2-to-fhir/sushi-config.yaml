@@ -1,0 +1,115 @@
+# ╭────────────────────────────────────────────────────────────────────────────────────────────────╮
+# │  ACTION REQUIRED: REVIEW AND EDIT THIS FILE TO ENSURE IT ACCURATELY REFLECTS YOUR PROJECT!     │
+# │                                                                                                │
+# │  This file was generated from your existing project files and will be used for SUSHI           │
+# │  configuration from now on. You may delete your package.json as it is no longer needed.        │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+# ╭─────────────────────────ImplementationGuide-hl7.fhir.uv.v2mappings.json────────────────────────╮
+# │  The properties below are used to create the ImplementationGuide resource. For a list of       │
+# │  supported properties, see:                                                                    │
+# │  http://build.fhir.org/ig/HL7/fhir-shorthand/branches/beta/sushi.html#ig-development           │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+id: hl7.fhir.uv.v2mappings
+canonical: http://hl7.org/fhir/uv/v2mappings
+version: 1.0.0
+name: HL7Version2toFHIR
+title: HL7 Version 2 to FHIR
+status: active
+extension:
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-wg
+    valueCode: oo
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm
+    valueInteger: 1
+  - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+    valueCode: trial-use
+publisher:
+  name: HL7 International / Orders and Observations
+contact:
+  - name: HL7 Orders and Observations Workgroup
+    telecom:
+      - system: url
+        value: http://www.hl7.org/Special/committees/orders
+jurisdiction: http://unstats.un.org/unsd/methods/m49/m49.htm#001
+description: The HL7 V2 to FHIR Implementation Guide supports the mapping of HL7 Version 2 messages segments, datatypes and vocabulary to HL7 FHIR Release 4.0 Bundles, Resources, Data Types and Coding Systems.
+license: CC0-1.0
+fhirVersion: 4.0.1
+
+parameters:
+  show-inherited-invariants: false
+  apply-contact: true
+  apply-context: true
+  apply-copyright: true
+  apply-jurisdiction: true
+  apply-license: true
+  apply-publisher: true
+  apply-version: true
+
+copyrightYear: 2020+
+releaseLabel: STU 1
+
+pages:
+  index.md:
+    title: V2 to FHIR
+  introduction.md:
+    title: Introduction
+  mapping_guidelines.md:
+    title: Mapping Guidelines
+  questions.md:
+    title: Questions
+  glossary.md:
+    title: Glossary
+  acknowledgements.md:
+    title: Acknowledgements
+  analysis.md:
+    title: IP Acknowledgements & IG Analysis
+  mappings.md:
+    title: Mappings
+  message_maps.md:
+    title: Message Maps
+  segment_maps.md:
+    title: Segment Maps
+  datatype_maps.md:
+    title: Datatype Maps
+  coding_system_maps.md:
+    title: Coding System Maps
+  implementation_considerations.md:
+    title: Implementation Considerations
+  validation.md:
+    title: Validation
+  test_conversions.md:
+    title: Test Conversions
+  profiles.md:
+    title: Profiles
+  antlr_condition_syntax.md:
+    title: ANTLR Condition Syntax
+  links.md:
+    title: Links
+  unspecified_mapping.md:
+    title: Unspecified Mapping
+
+# ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
+# │  To control the menu.xml using this config, uncomment and set the "menu" property.             │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+# menu:
+#   IG Home: index.html
+#   V2 to FHIR:
+#     Introduction: introduction.html
+#     Mapping Guidelines: mapping_guidelines.html
+#     Questions for Ballot Review: questions.html
+#     Glossary: glossary.html
+#     Acknowledgments: acknowledgements.html
+#     Links and References: links.html
+#   Mapping:
+#     Map Index: mappings.html
+#     Messages: message_maps.html
+#     Segments: segment_maps.html
+#     Data Types: datatype_maps.html
+#     Coding Systems: coding_system_maps.html
+#     Profiles: profiles.html
+#   Implementation and Use:
+#     Implementation Considerations: implementation_considerations.html
+#     Validation of Transformations: validation.html
+#     Test Message Conversions: test_conversions.html
+#   Artifact Index: artifacts.html
+#   Table of Contents: toc.html

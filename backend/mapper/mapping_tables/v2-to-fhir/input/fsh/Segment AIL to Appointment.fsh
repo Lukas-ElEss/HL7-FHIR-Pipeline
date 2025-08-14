@@ -1,0 +1,83 @@
+// HL7 Segment - FHIR R4_ AIL[Appointment] - Sheet1.csv
+Instance: SegmentAILToAppointment
+InstanceOf: ConceptMap
+Title: "Segment AIL to Appointment Map"
+Usage: #definition
+* title = "Segment AIL to Appointment Map"
+* description = "This ConceptMap represents a mapping from the HL7 V2 Segment AIL to the FHIR Appointment Resource."
+* id = "segment-ail-to-appointment"
+* url = "http://hl7.org/fhir/uv/v2mappings/ConceptMap/segment-ail-to-appointment"
+* name = "SegmentAILToAppointment"
+* insert PublicationData
+* extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/RelatedArtifact"
+* extension[0].extension[0].url = "type"
+* extension[0].extension[0].valueCode = #derived-from
+* extension[0].extension[1].url = "label"
+* extension[0].extension[1].valueString = "Segment AIL to Appointment.fsh"
+* extension[0].extension[2].url = "url"
+* extension[0].extension[2].valueUri = "https://docs.google.com/spreadsheets/d/1ZIiSCg23gdsYPJn89PRipOIKfdV6zM28P-YmGYcFyvQ/edit#gid=0"
+* group[0].element[0].code = #AIL-3
+* group[0].element[0].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].extension[0].extension[0].url = "type"
+* group[0].element[0].extension[0].extension[0].valueCode = #"PL"
+* group[0].element[0].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[0].extension[0].extension[1].valueInteger = 1
+* group[0].element[0].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[0].extension[0].extension[2].valueInteger = 1
+* group[0].element[0].display = "Location Resource ID"
+* group[0].element[0].target.equivalence = #equivalent
+* group[0].element[0].target.code = #participant.actor[1]
+* group[0].element[0].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[0].target.extension[0].extension[0].url = "type"
+* group[0].element[0].target.extension[0].extension[0].valueCode = #"Reference(Location)"
+* group[0].element[0].target.extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[0].target.extension[0].extension[1].valueInteger = 0
+* group[0].element[0].target.extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[0].target.extension[0].extension[2].valueInteger = 1
+* group[0].element[0].target.display = "participant.actor[1]"
+* group[0].element[1].code = #AIL-6
+* group[0].element[1].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[1].extension[0].extension[0].url = "type"
+* group[0].element[1].extension[0].extension[0].valueCode = #"DTM"
+* group[0].element[1].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[1].extension[0].extension[1].valueInteger = 1
+* group[0].element[1].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[1].extension[0].extension[2].valueInteger = 1
+* group[0].element[1].display = "Start Date/Time"
+* group[0].element[1].target.equivalence = #equivalent
+* group[0].element[1].target.code = #participant.period.start
+* group[0].element[1].target.display = "participant.period.start"
+* group[0].element[2].code = #AIL-7
+* group[0].element[2].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].extension[0].extension[0].url = "type"
+* group[0].element[2].extension[0].extension[0].valueCode = #"NM"
+* group[0].element[2].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[2].extension[0].extension[1].valueInteger = 1
+* group[0].element[2].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[2].extension[0].extension[2].valueInteger = 1
+* group[0].element[2].display = "Start Date/Time Offset"
+* group[0].element[2].target.equivalence = #equivalent
+* group[0].element[2].target.code = #participant.period.start
+* group[0].element[2].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[2].target.extension[0].extension[0].url = "assignment"
+* group[0].element[2].target.extension[0].extension[0].valueString = "/.start + AIL-7 according to AIL-8 units/"
+* group[0].element[2].target.display = "participant.period.start"
+* group[0].element[2].target.dependsOn[0].property = "Computable-ANTLR"
+* group[0].element[2].target.dependsOn[0].value = "IF AIL-6 NOT VALUED"
+* group[0].element[3].code = #AIL-9
+* group[0].element[3].extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].extension[0].extension[0].url = "type"
+* group[0].element[3].extension[0].extension[0].valueCode = #"NM"
+* group[0].element[3].extension[0].extension[1].url = "cardinalityMin"
+* group[0].element[3].extension[0].extension[1].valueInteger = 1
+* group[0].element[3].extension[0].extension[2].url = "cardinalityMax"
+* group[0].element[3].extension[0].extension[2].valueInteger = 1
+* group[0].element[3].display = "Duration"
+* group[0].element[3].target.equivalence = #equivalent
+* group[0].element[3].target.code = #participant.period.end
+* group[0].element[3].target.extension[0].url = "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+* group[0].element[3].target.extension[0].extension[0].url = "assignment"
+* group[0].element[3].target.extension[0].extension[0].valueString = "Appointment.participant.period.start + AIL-9"
+* group[0].element[3].target.display = "participant.period.end"
+* group[0].element[3].target.dependsOn[0].property = "Computable-ANTLR"
+* group[0].element[3].target.dependsOn[0].value = "IF AIL-6 IS VALUED"

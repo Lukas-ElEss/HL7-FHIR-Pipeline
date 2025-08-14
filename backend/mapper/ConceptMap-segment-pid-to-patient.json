@@ -1,0 +1,2171 @@
+{
+    "resourceType" : "ConceptMap",
+    "id" : "segment-pid-to-patient",
+    "text" : {
+      "status" : "generated",
+      "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ConceptMap segment-pid-to-patient</b></p><a name=\"segment-pid-to-patient\"> </a><a name=\"hcsegment-pid-to-patient\"> </a><a name=\"segment-pid-to-patient-en-US\"> </a><p>Mapping from (not specified) to (not specified)</p><br/><p><b>Group 1 </b>Mapping from <code>unspecified code system</code> to <code>unspecified code system</code></p><table class=\"grid\"><tr><td><b>Source Code</b></td><td><b>Relationship</b></td><td><b>Target Code</b></td><td><b>Comment</b></td></tr><tr><td>PID-2 (Patient ID)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[1]</td><td/></tr><tr><td>PID-3 (Patient Identifier List)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[2]</td><td/></tr><tr><td>PID-4 (Alternate Patient ID - PID)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[3]</td><td/></tr><tr><td>PID-5 (Patient Name)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>name[1]</td><td/></tr><tr><td>PID-6 (Mother's Maiden Name)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[1].url</td><td/></tr><tr><td>PID-6 (Mother's Maiden Name)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[1].valueString</td><td>This may not be the second name if there are repeats in PID-5. ext.patientMothersMaiden (string) also exists if we prefer.</td></tr><tr><td>PID-7 (Date/Time of Birth)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>birthDate</td><td>PROPOSAL MOVE TO IG IMPLEMENTATION GUIDANCE SECTION: Use ISO 8601 to establish the re-formatting from HL7 v2 data type to HL7 FHIR data type, particularly when mapping a platform datetime to platform date.  ADD OTHER REFERENCES ON HOW TO ACHIEVE THESE CONVERSIONS in Java, CSHarp, etc., etc.</td></tr><tr><td>PID-7 (Date/Time of Birth)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>birthDate.extension[1].url</td><td/></tr><tr><td>PID-7 (Date/Time of Birth)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>birthDate.extension[1].valueDateTime</td><td/></tr><tr><td>PID-8 (Administrative Sex)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>gender</td><td/></tr><tr><td>PID-9 (Patient Alias)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>name[2]</td><td/></tr><tr><td>PID-11 (Patient Address)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>address[1]</td><td/></tr><tr><td>PID-12 (County Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>address[1].district</td><td>This may not be the second occurrence if PID-11 repeats. Because PID-11 can repeat but PID-12 cannot, it's not appropriate to include PID-12 in an iteration of .address populated from PID-11</td></tr><tr><td>PID-12 (County Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>address[2].district</td><td/></tr><tr><td>PID-12 (County Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>address[2].district</td><td/></tr><tr><td>PID-12 (County Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>address[1].district</td><td/></tr><tr><td>PID-13 (Phone Number - Home)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>telecom[1]</td><td/></tr><tr><td>PID-13 (Phone Number - Home)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>telecom[1].use</td><td/></tr><tr><td>PID-14 (Phone Number - Business)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>telecom[2]</td><td/></tr><tr><td>PID-14 (Phone Number - Business)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>telecom[2].use</td><td/></tr><tr><td>PID-15 (Primary Language)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>communication.language</td><td>During implementation, if you know that the value in PID-15 is the preferred patient language, then Patient.communication.preferred can be set to &quot;true&quot;.</td></tr><tr><td>PID-16 (Marital Status)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>maritalStatus</td><td/></tr><tr><td>PID-17 (Religion)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[2].url</td><td/></tr><tr><td>PID-17 (Religion)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[2].valueCodeableConcept</td><td/></tr><tr><td>PID-19 (SSN Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[4].value</td><td>the value set for Identifier.type doesn't contain SSN but it does have SB (social beneficiary)</td></tr><tr><td>PID-19 (SSN Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[4].type.coding.code</td><td/></tr><tr><td>PID-19 (SSN Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[4].type.coding.code</td><td/></tr><tr><td>PID-19 (SSN Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[4].type.coding.system</td><td/></tr><tr><td>PID-19 (SSN Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[4].system</td><td>If working in a jurisdiction other than the US and this field is used for the local SSN equivalent, a different system will need to be identified.</td></tr><tr><td>PID-20 (Driver's License Number - Patient)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>identifier[5]</td><td/></tr><tr><td>PID-21 (Mother's Identifier)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>$this</td><td/></tr><tr><td>PID-23 (Birth Place)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[3].url</td><td/></tr><tr><td>PID-23 (Birth Place)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[3].valueAddress.text</td><td/></tr><tr><td>PID-24 (Multiple Birth Indicator)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>multipleBirthBoolean</td><td/></tr><tr><td>PID-25 (Birth Order)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>multipleBirthInteger</td><td/></tr><tr><td>PID-26 (Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[4].url</td><td/></tr><tr><td>PID-26 (Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[4].extension[1].url</td><td/></tr><tr><td>PID-26 (Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[4].extension[1].valueCodeableConcept</td><td>The standard extension does not include a value set</td></tr><tr><td>PID-28 (Nationality)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[5].url</td><td/></tr><tr><td>PID-28 (Nationality)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[5].extension[1].url</td><td/></tr><tr><td>PID-28 (Nationality)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[5].extension[1].valueCodeableConcept</td><td>The standard extension does not include a value set</td></tr><tr><td>PID-29 (Patient Death Date and Time)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>deceasedDateTime</td><td/></tr><tr><td>PID-30 (Patient Death Indicator)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>deceasedBoolean</td><td/></tr><tr><td>PID-35 (Taxonomic Classification Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].url</td><td/></tr><tr><td>PID-35 (Taxonomic Classification Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].extension[1].url</td><td/></tr><tr><td>PID-35 (Taxonomic Classification Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].extension[1].valueCodeableConcept</td><td/></tr><tr><td>PID-36 (Breed Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].url</td><td/></tr><tr><td>PID-36 (Breed Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].extension[2].url</td><td/></tr><tr><td>PID-36 (Breed Code)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[6].extension[2].valueCodeableConcept</td><td/></tr><tr><td>PID-39 (Tribal Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[7].url</td><td/></tr><tr><td>PID-39 (Tribal Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[7].extension[1].url</td><td/></tr><tr><td>PID-39 (Tribal Citizenship)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>extension[7].extension[1].valueCodeableConcept</td><td>The standard extension does not include a value set.  Also suggest that the extension should not be limited to &quot;country&quot;.  Consider adding a .type to the extension to distinguish tribal vs. &quot;country&quot; (or whatever we call it), or otherwise add an extension for tribal citizenship to accommodate the return flow.</td></tr><tr><td>PID-40 (Patient Telecommunication Information)</td><td><a href=\"http://hl7.org/fhir/R5/codesystem-concept-map-relationship.html#equivalent\" title=\"equivalent\">is equivalent to</a></td><td>telecom[3]</td><td/></tr></table></div>"
+    },
+    "extension" : [{
+      "extension" : [{
+        "url" : "type",
+        "valueCode" : "derived-from"
+      },
+      {
+        "url" : "label",
+        "valueString" : "Segment PID to Patient.fsh"
+      },
+      {
+        "url" : "url",
+        "valueUri" : "https://docs.google.com/spreadsheets/d/1_MOAJOykRWct_9cBG-EcPcWSpSObQFLboPB579DIoAI/edit#gid=0"
+      }],
+      "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/RelatedArtifact"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/structuredefinition-wg",
+      "valueCode" : "oo"
+    }],
+    "url" : "http://hl7.org/fhir/uv/v2mappings/ConceptMap/segment-pid-to-patient",
+    "version" : "1.0.0",
+    "name" : "SegmentPIDToPatient",
+    "title" : "Segment PID to Patient Map",
+    "status" : "active",
+    "experimental" : true,
+    "date" : "2025-04-30",
+    "publisher" : "HL7 International / Orders and Observations",
+    "contact" : [{
+      "name" : "HL7 Orders and Observations Workgroup",
+      "telecom" : [{
+        "system" : "url",
+        "value" : "http://www.hl7.org/Special/committees/orders"
+      }]
+    }],
+    "description" : "This ConceptMap represents a mapping from the HL7 V2 Segment PID to the FHIR Patient Resource.",
+    "jurisdiction" : [{
+      "coding" : [{
+        "system" : "http://unstats.un.org/unsd/methods/m49/m49.htm",
+        "code" : "001"
+      }]
+    }],
+    "copyright" : "Copyright (c) 2025, HL7 International, Inc., All Rights Reserved.",
+    "group" : [{
+      "element" : [{
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CX"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-2",
+        "display" : "Patient ID",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "Identifier"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[1]",
+          "display" : "identifier[1]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CX"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-3",
+        "display" : "Patient Identifier List",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "Identifier"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[2]",
+          "display" : "identifier[2]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CX"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-4",
+        "display" : "Alternate Patient ID - PID",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "Identifier"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[3]",
+          "display" : "identifier[3]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XPN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-5",
+        "display" : "Patient Name",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "HumanName"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "name[1]",
+          "display" : "name[1]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XPN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-6",
+        "display" : "Mother's Maiden Name",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-mothersMaidenName\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[1].url",
+          "display" : "extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XPN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-6",
+        "display" : "Mother's Maiden Name",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[1].valueString",
+          "display" : "extension[1].valueString",
+          "equivalence" : "equivalent",
+          "comment" : "This may not be the second name if there are repeats in PID-5. ext.patientMothersMaiden (string) also exists if we prefer."
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "DTM"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-7",
+        "display" : "Date/Time of Birth",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "date"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "birthDate",
+          "display" : "birthDate",
+          "equivalence" : "equivalent",
+          "comment" : "PROPOSAL MOVE TO IG IMPLEMENTATION GUIDANCE SECTION: Use ISO 8601 to establish the re-formatting from HL7 v2 data type to HL7 FHIR data type, particularly when mapping a platform datetime to platform date.  ADD OTHER REFERENCES ON HOW TO ACHIEVE THESE CONVERSIONS in Java, CSHarp, etc., etc."
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "DTM"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-7",
+        "display" : "Date/Time of Birth",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-birthTime\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "birthDate.extension[1].url",
+          "display" : "birthDate.extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "DTM"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-7",
+        "display" : "Date/Time of Birth",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "dateTime"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "birthDate.extension[1].valueDateTime",
+          "display" : "birthDate.extension[1].valueDateTime",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-8",
+        "display" : "Administrative Sex",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "code"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "ConceptMap/table-hl70001-to-administrative-gender"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "gender",
+          "display" : "gender",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XPN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-9",
+        "display" : "Patient Alias",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "HumanName"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "name[2]",
+          "display" : "name[2]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XAD"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-11",
+        "display" : "Patient Address",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "Address"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "address[1]",
+          "display" : "address[1]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-12",
+        "display" : "County Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "address[1].district",
+          "display" : "address[1].district",
+          "equivalence" : "equivalent",
+          "comment" : "This may not be the second occurrence if PID-11 repeats. Because PID-11 can repeat but PID-12 cannot, it's not appropriate to include PID-12 in an iteration of .address populated from PID-11"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-12",
+        "display" : "County Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "address[2].district",
+          "display" : "address[2].district",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-12",
+        "display" : "County Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "address[2].district",
+          "display" : "address[2].district",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-12",
+        "display" : "County Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "address[1].district",
+          "display" : "address[1].district",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XTN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-13",
+        "display" : "Phone Number - Home",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "ContactPoint"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "telecom[1]",
+          "display" : "telecom[1]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XTN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-13",
+        "display" : "Phone Number - Home",
+        "target" : [{
+          "code" : "telecom[1].use",
+          "display" : "telecom[1].use",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XTN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-14",
+        "display" : "Phone Number - Business",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "ContactPoint"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "telecom[2]",
+          "display" : "telecom[2]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XTN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-14",
+        "display" : "Phone Number - Business",
+        "target" : [{
+          "code" : "telecom[2].use",
+          "display" : "telecom[2].use",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-15",
+        "display" : "Primary Language",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "unspecified_mapping"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "communication.language",
+          "display" : "communication.language",
+          "equivalence" : "equivalent",
+          "comment" : "During implementation, if you know that the value in PID-15 is the preferred patient language, then Patient.communication.preferred can be set to \"true\"."
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-16",
+        "display" : "Marital Status",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "ConceptMap/table-hl70002-to-v3-maritalstatus"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "maritalStatus",
+          "display" : "maritalStatus",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-17",
+        "display" : "Religion",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-religion\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[2].url",
+          "display" : "extension[2].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-17",
+        "display" : "Religion",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "ConceptMap/table-hl70006-to-v3-religiousaffiliation"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[2].valueCodeableConcept",
+          "display" : "extension[2].valueCodeableConcept",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-19",
+        "display" : "SSN Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[4].value",
+          "display" : "identifier[4].value",
+          "equivalence" : "equivalent",
+          "comment" : "the value set for Identifier.type doesn't contain SSN but it does have SB (social beneficiary)"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-19",
+        "display" : "SSN Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "code"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"SS\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[4].type.coding.code",
+          "display" : "identifier[4].type.coding.code",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-19",
+        "display" : "SSN Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "code"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"SB\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[4].type.coding.code",
+          "display" : "identifier[4].type.coding.code",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-19",
+        "display" : "SSN Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://terminology.hl7.org/CodeSystem/v2-0203\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[4].type.coding.system",
+          "display" : "identifier[4].type.coding.system",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-19",
+        "display" : "SSN Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/sid/us-ssn.\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[4].system",
+          "display" : "identifier[4].system",
+          "equivalence" : "equivalent",
+          "comment" : "If working in a jurisdiction other than the US and this field is used for the local SSN equivalent, a different system will need to be identified."
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "DLN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-20",
+        "display" : "Driver's License Number - Patient",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "Identifier"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "identifier[5]",
+          "display" : "identifier[5]",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CX"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-21",
+        "display" : "Mother's Identifier",
+        "target" : [{
+          "code" : "$this",
+          "display" : "$this",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-23",
+        "display" : "Birth Place",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-birthPlace\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[3].url",
+          "display" : "extension[3].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ST"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-23",
+        "display" : "Birth Place",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "string"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[3].valueAddress.text",
+          "display" : "extension[3].valueAddress.text",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-24",
+        "display" : "Multiple Birth Indicator",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "boolean"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "ConceptMap/table-hl70136-to-special-values"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "multipleBirthBoolean",
+          "display" : "multipleBirthBoolean",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "NM"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-25",
+        "display" : "Birth Order",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "integer"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "multipleBirthInteger",
+          "display" : "multipleBirthInteger",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-26",
+        "display" : "Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-citizenship\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[4].url",
+          "display" : "extension[4].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-26",
+        "display" : "Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"code\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[4].extension[1].url",
+          "display" : "extension[4].extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-26",
+        "display" : "Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[4].extension[1].valueCodeableConcept",
+          "display" : "extension[4].extension[1].valueCodeableConcept",
+          "equivalence" : "equivalent",
+          "comment" : "The standard extension does not include a value set"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-28",
+        "display" : "Nationality",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-nationality\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[5].url",
+          "display" : "extension[5].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-28",
+        "display" : "Nationality",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"code\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[5].extension[1].url",
+          "display" : "extension[5].extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-28",
+        "display" : "Nationality",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[5].extension[1].valueCodeableConcept",
+          "display" : "extension[5].extension[1].valueCodeableConcept",
+          "equivalence" : "equivalent",
+          "comment" : "The standard extension does not include a value set"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "DTM"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-29",
+        "display" : "Patient Death Date and Time",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "dateTime"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "deceasedDateTime",
+          "display" : "deceasedDateTime",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "ID"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-30",
+        "display" : "Patient Death Indicator",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "boolean"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "mappedVia",
+              "valueUrl" : "ConceptMap/table-hl70136-to-special-values"
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "deceasedBoolean",
+          "display" : "deceasedBoolean",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-35",
+        "display" : "Taxonomic Classification Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-animal\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].url",
+          "display" : "extension[6].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-35",
+        "display" : "Taxonomic Classification Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"species\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].extension[1].url",
+          "display" : "extension[6].extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-35",
+        "display" : "Taxonomic Classification Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].extension[1].valueCodeableConcept",
+          "display" : "extension[6].extension[1].valueCodeableConcept",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-36",
+        "display" : "Breed Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-animal\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].url",
+          "display" : "extension[6].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-36",
+        "display" : "Breed Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"breed\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].extension[2].url",
+          "display" : "extension[6].extension[2].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : 1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : 1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-36",
+        "display" : "Breed Code",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[6].extension[2].valueCodeableConcept",
+          "display" : "extension[6].extension[2].valueCodeableConcept",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-39",
+        "display" : "Tribal Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"http://hl7.org/fhir/StructureDefinition/patient-citizenship\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[7].url",
+          "display" : "extension[7].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-39",
+        "display" : "Tribal Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "uri"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "fixedValue",
+              "valueString" : "\"code\""
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[7].extension[1].url",
+          "display" : "extension[7].extension[1].url",
+          "equivalence" : "equivalent"
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "CWE"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-39",
+        "display" : "Tribal Citizenship",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "CodeableConcept"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 1
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : 1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "extension[7].extension[1].valueCodeableConcept",
+          "display" : "extension[7].extension[1].valueCodeableConcept",
+          "equivalence" : "equivalent",
+          "comment" : "The standard extension does not include a value set.  Also suggest that the extension should not be limited to \"country\".  Consider adding a .type to the extension to distinguish tribal vs. \"country\" (or whatever we call it), or otherwise add an extension for tribal citizenship to accommodate the return flow."
+        }]
+      },
+      {
+        "extension" : [{
+          "extension" : [{
+            "url" : "type",
+            "valueCode" : "XTN"
+          },
+          {
+            "url" : "cardinalityMin",
+            "valueInteger" : -1
+          },
+          {
+            "url" : "cardinalityMax",
+            "valueInteger" : -1
+          }],
+          "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+        }],
+        "code" : "PID-40",
+        "display" : "Patient Telecommunication Information",
+        "target" : [{
+          "extension" : [{
+            "extension" : [{
+              "url" : "type",
+              "valueCode" : "ContactPoint"
+            },
+            {
+              "url" : "cardinalityMin",
+              "valueInteger" : 0
+            },
+            {
+              "url" : "cardinalityMax",
+              "valueInteger" : -1
+            }],
+            "url" : "http://hl7.org/fhir/uv/v2mappings/StructureDefinition/TypeInfo"
+          }],
+          "code" : "telecom[3]",
+          "display" : "telecom[3]",
+          "equivalence" : "equivalent"
+        }]
+      }]
+    }]
+  }

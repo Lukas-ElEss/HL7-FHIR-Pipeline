@@ -1,0 +1,7 @@
+flask
+flask-cors
+hl7
+requests
+faker
+fhir.resources>=6.4.0
+fhirpy
